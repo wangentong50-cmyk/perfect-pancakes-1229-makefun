@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const recipe: string =
-  "Whisk 2 cups flour, 2 tablespoons sugar, 1 teaspoon baking powder and a pinch of salt with 1.5 cups milk, 2 eggs and 3 tablespoons melted butter, rest the batter 10 minutes, then ladle it onto a hot buttered pan and flip exactly once, when the bubbles pop and stay open — golden outside, cloud inside.";
+  "Whisk 2 cups flour, 2 tbsp sugar, 1 tsp baking powder and a pinch of salt with 1.5 cups milk, 2 eggs and melted butter; rest 10 minutes, then flip once when bubbles pop and stay open.";
 
 function assertOneLine(text: string): string {
   const trimmed = text.trim();
